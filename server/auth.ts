@@ -1,8 +1,8 @@
 import crypto from 'crypto';
-import { NextFunction, Request, Response } from 'express';
+import type { NextFunction, Request, Response } from 'express';
 import jwt from 'jsonwebtoken';
 import { getDb, saveDatabase } from './db.ts';
-import { AuditLog, PublicUser, User, UserRole } from './types.ts';
+import type { AuditLog, PublicUser, User, UserRole } from './types.ts';
 
 const JWT_SECRET =
   process.env.JWT_SECRET?.trim() || crypto.randomBytes(32).toString('hex');
