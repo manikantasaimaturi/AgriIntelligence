@@ -1,4 +1,4 @@
-import { Crop, ForecastDay, MarketPrice, PricePrediction } from '../types.ts';
+import type { Crop, ForecastDay, MarketPrice, PricePrediction } from '../types.ts';
 
 function addDays(dateStr: string, days: number): string {
   const dt = new Date(`${dateStr}T00:00:00Z`);
