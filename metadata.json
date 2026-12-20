@@ -1,0 +1,6 @@
+{
+  "name": "AgriIntelligence",
+  "description": "Location-based agricultural market intelligence, net profit optimization, and price forecasting platform for farmers, market yard officials, traders, and administrators.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

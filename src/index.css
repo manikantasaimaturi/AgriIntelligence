@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-body: "DM Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-950: #0d2219;
+  --color-forest-900: #143325;
+  --color-forest-800: #1b4332;
+  --color-forest-700: #255943;
+  --color-forest-100: #e5eee9;
+  --color-forest-50: #f2f7f4;
+
+  --color-canvas: #f7f6f1;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0eee6;
+  --color-line: #e2dfd5;
+  --color-ink: #16201a;
+  --color-ink-muted: #515d56;
+  --color-ink-subtle: #6e7972;
+
+  --color-positive: #1b6b3e;
+  --color-caution: #9a5b08;
+  --color-danger: #9f2323;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-forest-800);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
