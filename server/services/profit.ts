@@ -1,4 +1,4 @@
-import { Crop, GeoPoint, MarketPrice, MarketYard } from '../types.ts';
+import type { Crop, GeoPoint, MarketPrice, MarketYard } from '../types.ts';
 import { calculateDistanceKm } from './geo.ts';
 
 export interface ProfitCalculationInput {
