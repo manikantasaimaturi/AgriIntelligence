@@ -1,5 +1,4 @@
-import { GeoPoint } from '../types.ts';
-
+import type { GeoPoint } from '../types.ts';
 export interface LocationPreset {
   state: 'Andhra Pradesh' | 'Telangana';
   district: string;
